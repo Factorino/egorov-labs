@@ -377,20 +377,20 @@ namespace WinForms
                 DeleteElement();
                 return true;
             }
-            // Ctrl+W - создать документ Word
-            if (keyData == (Keys.Control | Keys.W))
+            // Ctrl+C - создать документ Word
+            if (keyData == (Keys.Control | Keys.C))
             {
                 CreateWordDocument();
                 return true;
             }
-            // Ctrl+E - создать документ Excel
-            if (keyData == (Keys.Control | Keys.E))
+            // Ctrl+T - создать документ Excel
+            if (keyData == (Keys.Control | Keys.T))
             {
                 CreateExcelDocument();
                 return true;
             }
-            // Ctrl+P - создать документ Pdf
-            if (keyData == (Keys.Control | Keys.P))
+            // Ctrl+S - создать документ Pdf
+            if (keyData == (Keys.Control | Keys.S))
             {
                 CreatePdfDocument();
                 return true;
