@@ -10,7 +10,7 @@ namespace DatabaseImplement
 {
     public class Database : DbContext
     {
-        private string _DSN = "Host=localhost;Port=5432;Database=COPLabWorkss;Username=postgres;Password=2004";
+        private string _DSN = "Host=localhost;Port=5432;Database=COPLabWorkss;Username=postgres;Password=postgres.";
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
