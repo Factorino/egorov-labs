@@ -48,55 +48,55 @@
             // 
             contextMenuStrip.Items.AddRange(new ToolStripItem[] { createElementToolStripMenuItem, updateElementToolStripMenuItem, deleteElementToolStripMenuItem, createWordDocumentToolStripMenuItem, createExcelDocumentToolStripMenuItem, createPdfDocumentToolStripMenuItem, departmentTypesToolStripMenuItem });
             contextMenuStrip.Name = "contextMenuStrip";
-            contextMenuStrip.Size = new Size(287, 158);
+            contextMenuStrip.Size = new Size(295, 180);
             contextMenuStrip.Text = "Контекстное меню";
             // 
             // createElementToolStripMenuItem
             // 
             createElementToolStripMenuItem.Name = "createElementToolStripMenuItem";
-            createElementToolStripMenuItem.Size = new Size(286, 22);
+            createElementToolStripMenuItem.Size = new Size(294, 22);
             createElementToolStripMenuItem.Text = "Добавить запись";
             createElementToolStripMenuItem.Click += createElementToolStripMenuItem_Click;
             // 
             // updateElementToolStripMenuItem
             // 
             updateElementToolStripMenuItem.Name = "updateElementToolStripMenuItem";
-            updateElementToolStripMenuItem.Size = new Size(286, 22);
+            updateElementToolStripMenuItem.Size = new Size(294, 22);
             updateElementToolStripMenuItem.Text = "Редактировать запись";
             updateElementToolStripMenuItem.Click += updateElementToolStripMenuItem_Click;
             // 
             // deleteElementToolStripMenuItem
             // 
             deleteElementToolStripMenuItem.Name = "deleteElementToolStripMenuItem";
-            deleteElementToolStripMenuItem.Size = new Size(286, 22);
+            deleteElementToolStripMenuItem.Size = new Size(294, 22);
             deleteElementToolStripMenuItem.Text = "Удалить запись";
             deleteElementToolStripMenuItem.Click += deleteElementToolStripMenuItem_Click;
             // 
             // createWordDocumentToolStripMenuItem
             // 
             createWordDocumentToolStripMenuItem.Name = "createWordDocumentToolStripMenuItem";
-            createWordDocumentToolStripMenuItem.Size = new Size(286, 22);
-            createWordDocumentToolStripMenuItem.Text = "Создать документ с диаграммой в PDF";
+            createWordDocumentToolStripMenuItem.Size = new Size(294, 22);
+            createWordDocumentToolStripMenuItem.Text = "Создать документ с диаграммой в Word";
             createWordDocumentToolStripMenuItem.Click += createWordDocumentToolStripMenuItem_Click;
             // 
             // createExcelDocumentToolStripMenuItem
             // 
             createExcelDocumentToolStripMenuItem.Name = "createExcelDocumentToolStripMenuItem";
-            createExcelDocumentToolStripMenuItem.Size = new Size(286, 22);
+            createExcelDocumentToolStripMenuItem.Size = new Size(294, 22);
             createExcelDocumentToolStripMenuItem.Text = "Создать документ с таблицей Excel";
             createExcelDocumentToolStripMenuItem.Click += createExcelDocumentToolStripMenuItem_Click;
             // 
             // createPdfDocumentToolStripMenuItem
             // 
             createPdfDocumentToolStripMenuItem.Name = "createPdfDocumentToolStripMenuItem";
-            createPdfDocumentToolStripMenuItem.Size = new Size(286, 22);
+            createPdfDocumentToolStripMenuItem.Size = new Size(294, 22);
             createPdfDocumentToolStripMenuItem.Text = "Создать документ с текстом в Pdf";
             createPdfDocumentToolStripMenuItem.Click += createPdfDocumentToolStripMenuItem_Click;
             // 
             // departmentTypesToolStripMenuItem
             // 
             departmentTypesToolStripMenuItem.Name = "departmentTypesToolStripMenuItem";
-            departmentTypesToolStripMenuItem.Size = new Size(286, 22);
+            departmentTypesToolStripMenuItem.Size = new Size(294, 22);
             departmentTypesToolStripMenuItem.Text = "Типы подразделений";
             departmentTypesToolStripMenuItem.Click += departmentTypesToolStripMenuItem_Click;
             // 
